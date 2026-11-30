@@ -3,7 +3,7 @@ require "connection.php";
 
 if (isset($_GET["id"])) {
 
-    $pid = $_GET["id"];
+    $pid = (int)$_GET["id"];
 
     $product_rs = Database::search("SELECT product.id,product.price,product.description,product.title,
     product.datetime_added,product.category_cat_id,
